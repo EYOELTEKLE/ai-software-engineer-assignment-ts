@@ -61,3 +61,23 @@ Create `EXPLANATION.md` (max 250 words) containing:
 ## Submission
 
 - Submit a public GitHub repository URL containing your solution to the Google form link provided.
+
+## Run tests locally
+
+1. Install dependencies:
+
+	npm install
+
+2. Run the test suite:
+
+	npm test
+
+## Run tests with Docker
+
+1. Build the Docker image:
+
+	docker build -t ai-software-engineer-assignment-ts .
+
+2. Run the container (it runs `npm test` by default):
+
+	docker run --rm ai-software-engineer-assignment-ts
